@@ -25,6 +25,8 @@ git clone https://github.com/Xinyang-Li666/HPC-Optimization.git .agents/skills/h
 | 软件在新硬件上无法运行，先检查什么？ | [环境与性能诊断](references/optimization-guide.md) |
 | 如何用少量计算区分多个优化因素？ | [基准测试与数值验证](references/benchmark-guide.md) |
 | 优化投入需要运行多久才能收回？ | [成本分析与假设算例](references/cost-analysis.md) |
-| 局部算子变快，为何完整计算仍可能变慢？ | [单卡 DCU 分子动力学案例](cases/single-dcu.md) |
+| DPA4C 接近十倍的提速来自哪些改动？ | [单卡 DCU 分子动力学案例](cases/single-dcu.md) |
+
+单卡案例同时给出两条基线。100 步短测中，融合版每步约 18.06 毫秒，相对初始压缩版快 9.89 倍，相对上轮优化版快 1.98 倍。案例包含分项对照和数值校验，未分发势函数、运行库或集群配置。
 
 [技能入口](SKILL.md)与[调用策略](agents/openai.yaml)随仓库提供。默认关闭隐式调用。仓库只包含指导文档和配置，无后台服务、调度器或自动提交脚本。实际计算需使用已有的授权环境。案例经过脱敏，适合借鉴实验设计，不能作为其他硬件的性能承诺。
