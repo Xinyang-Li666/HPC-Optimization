@@ -1,0 +1,6 @@
+interface:
+  display_name: "高性能计算优化"
+  short_description: "按需诊断高性能计算瓶颈，设计低成本对照实验并评估投入收益"
+  default_prompt: "用 $hpc-optimization 分析现有计算日志，建议最小对照实验，先不提交作业。"
+policy:
+  allow_implicit_invocation: false
